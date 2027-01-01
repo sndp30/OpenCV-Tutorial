@@ -7,8 +7,8 @@ while True:
     width = int(cam.get(3))
     height = int(cam.get(4))
 
-
-    cv2.imshow("frame",frame)
+    img = cv2.line(frame,(0,0),(width,height),(255,0,0),5)
+    cv2.imshow("frame",img)
 
     if cv2.waitKey(1) == ord('x'):
         break
